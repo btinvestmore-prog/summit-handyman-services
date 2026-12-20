@@ -1,0 +1,2 @@
+document.getElementById("year").textContent=new Date().getFullYear();
+document.getElementById("estimate-form").addEventListener("submit",function(e){e.preventDefault();const f=new FormData(e.currentTarget);const subject=encodeURIComponent("Website estimate request - Summit Handyman Services");const body=encodeURIComponent("Name: "+(f.get("name")||"")+"\nPhone: "+(f.get("phone")||"")+"\nEmail: "+(f.get("email")||"")+"\n\nProject details:\n"+(f.get("project")||""));window.location.href="mailto:Btinvestmore@gmail.com?subject="+subject+"&body="+body;});
